@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://dezline.kz/sitemap.xml
+Sitemap: https://dezline-aert.netlify.app/sitemap.xml
